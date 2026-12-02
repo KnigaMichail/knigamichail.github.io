@@ -267,3 +267,30 @@ button { font: inherit; }
   .project-features h4 { font-size:8px; }
   .project-gallery-note { font-size:9px; line-height:1.6; }
 }
+
+
+/* Ovnezey screenshot gallery */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 30px;
+}
+.project-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid rgba(180,214,139,.24);
+  background: rgba(0,0,0,.35);
+  image-rendering: auto;
+  transition: border-color .2s, transform .2s, filter .2s;
+}
+.project-gallery img:hover {
+  border-color: rgba(180,214,139,.7);
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+  .project-gallery { grid-template-columns: 1fr; gap: 10px; }
+}

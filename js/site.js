@@ -24,7 +24,7 @@
       ovnezeyDescription:"Чарли живёт в мрачном городе будущего, где тяжёлая работа и долги стали частью повседневности. После загадочного происшествия на заводе привычный мир начинает меняться. Герою предстоит разобраться в происходящем и столкнуться с тайнами, которые могут оказаться гораздо ближе, чем кажется.",
       gameplayTitle:"ОСОБЕННОСТИ ИГРЫ", gameplayStory:"Атмосферное повествование и диалоги",
       gameplayExplore:"Исследование сцен и взаимодействие с окружением", gameplayChoices:"Сюжетные выборы, влияющие на развитие истории",
-      gameplayEndings:"Несколько вариантов финала", galleryPending:"СКРИНШОТЫ ИГРЫ // ГАЛЕРЕЯ ГОТОВИТСЯ К ПУБЛИКАЦИИ",
+      gameplayEndings:"Несколько вариантов финала", 
       projectsReturn:"ВЕРНУТЬСЯ В ГОЛОКРОН ↗"
     },
     en: {
@@ -49,7 +49,7 @@
       ovnezeyDescription:"Charlie lives in a grim city of the future, where hard work and debt are part of everyday life. After a mysterious incident at the factory, the world he knows begins to change. He must make sense of what is happening and face secrets that may be closer than they seem.",
       gameplayTitle:"GAME FEATURES", gameplayStory:"Atmospheric storytelling and dialogue",
       gameplayExplore:"Explore scenes and interact with the environment", gameplayChoices:"Story choices that shape the narrative",
-      gameplayEndings:"Multiple possible endings", galleryPending:"GAME SCREENSHOTS // GALLERY COMING SOON",
+      gameplayEndings:"Multiple possible endings", 
       projectsReturn:"RETURN TO HOLOCRON ↗"
     }
   };
